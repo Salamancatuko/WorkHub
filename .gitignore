@@ -1,0 +1,6 @@
+WorkHub.exe
+config.json
+workhub.log
+workhub.log.*
+*.test
+*.out
